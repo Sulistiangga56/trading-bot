@@ -1,0 +1,24 @@
+{
+  "name": "bot-trading",
+  "version": "1.0.0",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "node src/main.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@adiwajshing/baileys": "^3.2.0",
+    "axios": "^1.13.2",
+    "binance-api-node": "^0.13.2",
+    "dotenv": "^17.2.3",
+    "mysql2": "^3.15.3",
+    "node-binance-api": "^1.0.18",
+    "node-cron": "^4.2.1",
+    "node-telegram-bot-api": "^0.66.0",
+    "pino": "^10.1.0",
+    "technicalindicators": "^3.1.0"
+  }
+}
